@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-28T10:46:50+03:00",
-  "tarih_yerel": "28.12.2026",
+  "updated_at": "2026-12-29T10:54:45+03:00",
+  "tarih_yerel": "29.12.2026",
   "kaynaklar": {
     "sehirhatlari": {
       "site": "https://sehirhatlari.istanbul",
-      "son_guncel": "2026-12-28T10:46:48+03:00",
+      "son_guncel": "2026-12-29T10:54:43+03:00",
       "durum": "ok",
       "sefer_sayisi": 74
     },
     "mavimarmara": {
       "site": "https://mavimarmara.net",
-      "son_guncel": "2026-12-28T10:46:48+03:00",
+      "son_guncel": "2026-12-29T10:54:43+03:00",
       "durum": "ok",
       "sefer_sayisi": 44
     },
     "prenstur": {
       "site": "https://prenstur.net",
-      "son_guncel": "2026-12-28T10:46:50+03:00",
+      "son_guncel": "2026-12-29T10:54:45+03:00",
       "durum": "ok",
       "sefer_sayisi": 56
     }
